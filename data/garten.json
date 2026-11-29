@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "titel": "Garten-App – Parzelle 23",
-  "stand": "28. Nov. 2026",
-  "standIso": "2026-11-28",
+  "stand": "29. Nov. 2026",
+  "standIso": "2026-11-29",
   "zusammenfassung": "Laufendes Gartenbuch für den Kleingarten in Magdeburg (440 m², Boden humos, Süden oben auf der Skizze): Aufgaben, Jahresübersicht, Wasser & Technik, Bestand und Tagebuch.",
   "kategorien": [
     { "key": "wasser", "label": "Wasser & Technik" },
@@ -35,7 +35,7 @@
   "monateKurz": ["J", "F", "M", "A", "M", "J", "J", "A", "S", "O", "N", "D"],
   "heute": [
     {
-      "text": "Frost übers Wochenende: heute (Sa.) max. 1,6 °C, nachts −1,8 °C; So. 29.11. kaum über 0 °C (max. 0,8 °C), Nacht auf So. bis −3,2 °C. Ab Mo. 30.11. milder (4,3 °C), Nächte bis Do. um 0 °C, Do. 3.12. bis 6,7 °C, fast trocken. Falls die Wassertechnik noch offen ist: Mo. 30.11. mittags nachholen. Erst Regenfässer, Pumpe und Außenhahn auf Frostrisse ansehen, dann Fässer samt Filter leeren und umdrehen, Pumpe und Leitungen entleeren, Pumpe frostfrei einlagern, Brunnenrohr abdecken, Schläuche leeren, Außenhahn absperren, entleeren und offen lassen (Kosten: keine)",
+      "text": "Frost heute (So. 29.11.): nachts bis −3,8 °C, tagsüber knapp 1 °C. Mo. 30.11. und Di. 1.12. Nächte um 0 °C, tags 2,6 bzw. 4,5 °C; Mi. 2.12. und Do. 3.12. mild bis 7,6 °C mit etwas Regen, Do. Böen bis 43 km/h; ab Sa. 5.12. wieder leichter Nachtfrost. Falls die Wassertechnik noch offen ist: Di. 1.12. oder Mi. 2.12. mittags nachholen (nicht heute). Erst Regenfässer, Pumpe und Außenhahn auf Frostrisse ansehen, dann Fässer samt Filter leeren und umdrehen, Pumpe und Leitungen entleeren, Pumpe frostfrei einlagern, Brunnenrohr abdecken, Schläuche leeren, Außenhahn entleeren und offen lassen (Kosten: keine)",
       "bereich": "Wasser & Technik · Regenfässer, Pumpe, Schläuche, Außenhahn",
       "kategorie": "wasser",
       "ref": [
@@ -49,32 +49,30 @@
       "done": false
     },
     {
-      "text": "Im Tauwetter Mo. 30.11. bis Do. 3.12.: falls noch offen Beerenschnitt (Johannisbeeren auf 8–10 kräftige Triebe auslichten, abgetragene Himbeer-Sommerruten bodennah weg). Dabei gleich Laub verteilen: einen Teil des Laubs vom Rasen auf blanke Stellen in Beet 1 und Beet 2 legen, etwa eine Hand hoch, nicht umgraben; unter den Beeren bleibt eine lockere Laubschicht liegen. Gesundes Schnittgut und Restlaub auf den Laubhaufen neben der Sauerkirsche (Kosten: keine)",
-      "bereich": "Beeren · Johannisbeeren, Himbeeren / Beet 1, Beet 2 / Rasen · Laub",
-      "kategorie": "beete",
+      "text": "Mildester Tag Mi. 2.12. (bis 7,2 °C): falls noch offen Beerenschnitt (Johannisbeeren auf 8–10 kräftige Triebe auslichten, abgetragene Himbeer-Sommerruten bodennah weg) und letzte Fruchtmumien an Süßkirsche, Sauerkirsche und Pflaume abnehmen (Hausmüll, nicht Kompost). Gesundes Schnittgut auf den Laubhaufen neben der Sauerkirsche; Laub als Mulch auf blanke Stellen in Beet 1 und Beet 2, nach dem Wind am Do. kurz kontrollieren (Kosten: keine)",
+      "bereich": "Beeren · Johannisbeeren, Himbeeren / Obstbäume · Fruchtmumien / Beet 1, Beet 2",
+      "kategorie": "obst",
       "ref": [
         "2026-11-obst-johannisbeeren",
         "m11-johannis",
         "2026-11-obst-himbeeren",
         "m11-himbeer",
-        "2026-11-beete-mulch",
-        "m11-mulch",
-        "m11-rasen",
-        "2026-11-natur-beerenmulch",
-        "m11-beerenmulch",
+        "2026-12-obst-01",
+        "m12-mumien",
         "2026-11-natur-laubhaufen",
-        "m11-laub"
+        "m11-laub",
+        "2026-12-beete-01",
+        "m12-mulch"
       ],
       "done": false
     },
     {
-      "text": "Gewächshaus übers Frost-Wochenende zu lassen, Vlies bleibt auf dem Feldsalat. Ab Mo. 30.11. mittags 10 Minuten lüften und vor dem Abend wieder schließen; Feldsalat dann wieder nach Bedarf schneiden (Rosetten abschneiden, nicht ausreißen, Schimmeliges entfernen)",
-      "bereich": "Gewächshaus · Feldsalat",
-      "kategorie": "gewaechshaus",
+      "text": "Frosttag drinnen nutzen: Saatgut sichten und Wunschliste für 2027 schreiben. Vorhandene Tüten gegen die Einkaufsliste im Gartenplan halten (14 Tüten Gemüsesaatgut ca. 49 €, Tomate 2 Tüten ca. 8 €, Phacelia 250 g ca. 8 €, Blumensaat für die Säume 3 Tüten ca. 8 €; Steckzwiebeln 250 g ca. 6 € erst im März). Abgelaufene Möhren- und Petersiliensamen ersetzen, die keimen nach 1–2 Jahren schlecht",
+      "bereich": "Allgemein · Saatgut",
+      "kategorie": "beete",
       "ref": [
-        "2026-11-gewaechshaus-lueften",
-        "m11-lueften",
-        "m11-feldsalat"
+        "2026-12-beete-02",
+        "m12-saat"
       ],
       "done": false
     }
