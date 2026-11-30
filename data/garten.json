@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "titel": "Garten-App – Parzelle 23",
-  "stand": "29. Nov. 2026",
-  "standIso": "2026-11-29",
+  "stand": "30. Nov. 2026",
+  "standIso": "2026-11-30",
   "zusammenfassung": "Laufendes Gartenbuch für den Kleingarten in Magdeburg (440 m², Boden humos, Süden oben auf der Skizze): Aufgaben, Jahresübersicht, Wasser & Technik, Bestand und Tagebuch.",
   "kategorien": [
     { "key": "wasser", "label": "Wasser & Technik" },
@@ -35,7 +35,7 @@
   "monateKurz": ["J", "F", "M", "A", "M", "J", "J", "A", "S", "O", "N", "D"],
   "heute": [
     {
-      "text": "Frost heute (So. 29.11.): nachts bis −3,8 °C, tagsüber knapp 1 °C. Mo. 30.11. und Di. 1.12. Nächte um 0 °C, tags 2,6 bzw. 4,5 °C; Mi. 2.12. und Do. 3.12. mild bis 7,6 °C mit etwas Regen, Do. Böen bis 43 km/h; ab Sa. 5.12. wieder leichter Nachtfrost. Falls die Wassertechnik noch offen ist: Di. 1.12. oder Mi. 2.12. mittags nachholen (nicht heute). Erst Regenfässer, Pumpe und Außenhahn auf Frostrisse ansehen, dann Fässer samt Filter leeren und umdrehen, Pumpe und Leitungen entleeren, Pumpe frostfrei einlagern, Brunnenrohr abdecken, Schläuche leeren, Außenhahn entleeren und offen lassen (Kosten: keine)",
+      "text": "Wetter: bis Do. 3.12. frostarm (Nächte um 0 °C, Do. bis 7,2 °C und frostfreie Nacht), Fr. 4.12. und Sa. 5.12. wieder Frost bis −1,8 °C, Sa. Dauerfrost (höchstens −0,1 °C); So. 6.12. mild bis 7,6 °C mit Regen und Böen bis 45 km/h. Falls die Wassertechnik noch offen ist: spätestens Do. 3.12. mittags erledigen. Erst auf Frostrisse prüfen, dann Regenfässer samt Filter leeren und umdrehen, Pumpe und Leitungen entleeren, Pumpe frostfrei einlagern, Brunnenrohr abdecken, Schläuche und Außenhahn leeren, Hahn offen lassen (Kosten: keine)",
       "bereich": "Wasser & Technik · Regenfässer, Pumpe, Schläuche, Außenhahn",
       "kategorie": "wasser",
       "ref": [
@@ -49,8 +49,8 @@
       "done": false
     },
     {
-      "text": "Mildester Tag Mi. 2.12. (bis 7,2 °C): falls noch offen Beerenschnitt (Johannisbeeren auf 8–10 kräftige Triebe auslichten, abgetragene Himbeer-Sommerruten bodennah weg) und letzte Fruchtmumien an Süßkirsche, Sauerkirsche und Pflaume abnehmen (Hausmüll, nicht Kompost). Gesundes Schnittgut auf den Laubhaufen neben der Sauerkirsche; Laub als Mulch auf blanke Stellen in Beet 1 und Beet 2, nach dem Wind am Do. kurz kontrollieren (Kosten: keine)",
-      "bereich": "Beeren · Johannisbeeren, Himbeeren / Obstbäume · Fruchtmumien / Beet 1, Beet 2",
+      "text": "Do. 3.12. ist der mildeste Tag vor dem Frost (bis 7,2 °C): falls noch offen Beerenschnitt (Johannisbeeren auf 8–10 kräftige Triebe auslichten, abgetragene Himbeer-Sommerruten bodennah ab) und letzte Fruchtmumien an Süßkirsche, Sauerkirsche und Pflaume abnehmen (Hausmüll, nicht Kompost). Gesundes Schnittgut auf den Laubhaufen neben der Sauerkirsche (Kosten: keine)",
+      "bereich": "Beeren · Johannisbeeren, Himbeeren / Obstbäume · Fruchtmumien",
       "kategorie": "obst",
       "ref": [
         "2026-11-obst-johannisbeeren",
@@ -58,21 +58,23 @@
         "2026-11-obst-himbeeren",
         "m11-himbeer",
         "2026-12-obst-01",
-        "m12-mumien",
-        "2026-11-natur-laubhaufen",
-        "m11-laub",
-        "2026-12-beete-01",
-        "m12-mulch"
+        "m12-mumien"
       ],
       "done": false
     },
     {
-      "text": "Frosttag drinnen nutzen: Saatgut sichten und Wunschliste für 2027 schreiben. Vorhandene Tüten gegen die Einkaufsliste im Gartenplan halten (14 Tüten Gemüsesaatgut ca. 49 €, Tomate 2 Tüten ca. 8 €, Phacelia 250 g ca. 8 €, Blumensaat für die Säume 3 Tüten ca. 8 €; Steckzwiebeln 250 g ca. 6 € erst im März). Abgelaufene Möhren- und Petersiliensamen ersetzen, die keimen nach 1–2 Jahren schlecht",
-      "bereich": "Allgemein · Saatgut",
-      "kategorie": "beete",
+      "text": "Gewächshaus: Di. 1.12. bis Do. 3.12. mittags bei Sonne etwa 10 Minuten lüften, dann wieder schließen. Feldsalat-Rosetten abschneiden statt ausreißen, Schimmeliges entfernen. Ab Fr. 4.12. bleibt das Haus zu, Vlies wieder locker über den Feldsalat. Nach dem Wind am So. 6.12. Laubmulch auf Beet 1 und Beet 2 sowie die Abdeckungen von Fässern und Brunnenrohr kontrollieren (Kosten: keine)",
+      "bereich": "Gewächshaus · Feldsalat / Beet 1, Beet 2 / Wasser & Technik",
+      "kategorie": "gewaechshaus",
       "ref": [
-        "2026-12-beete-02",
-        "m12-saat"
+        "2026-12-gewaechshaus-01",
+        "m12-lueften",
+        "2027-12-gewaechshaus-01",
+        "m12-feldsalat",
+        "2026-12-beete-01",
+        "m12-mulch",
+        "2026-12-wasser-01",
+        "m12-abdeckung"
       ],
       "done": false
     }
