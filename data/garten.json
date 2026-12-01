@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "titel": "Garten-App – Parzelle 23",
-  "stand": "30. Nov. 2026",
-  "standIso": "2026-11-30",
+  "stand": "1. Dez. 2026",
+  "standIso": "2026-12-01",
   "zusammenfassung": "Laufendes Gartenbuch für den Kleingarten in Magdeburg (440 m², Boden humos, Süden oben auf der Skizze): Aufgaben, Jahresübersicht, Wasser & Technik, Bestand und Tagebuch.",
   "kategorien": [
     { "key": "wasser", "label": "Wasser & Technik" },
@@ -35,7 +35,7 @@
   "monateKurz": ["J", "F", "M", "A", "M", "J", "J", "A", "S", "O", "N", "D"],
   "heute": [
     {
-      "text": "Wetter: bis Do. 3.12. frostarm (Nächte um 0 °C, Do. bis 7,2 °C und frostfreie Nacht), Fr. 4.12. und Sa. 5.12. wieder Frost bis −1,8 °C, Sa. Dauerfrost (höchstens −0,1 °C); So. 6.12. mild bis 7,6 °C mit Regen und Böen bis 45 km/h. Falls die Wassertechnik noch offen ist: spätestens Do. 3.12. mittags erledigen. Erst auf Frostrisse prüfen, dann Regenfässer samt Filter leeren und umdrehen, Pumpe und Leitungen entleeren, Pumpe frostfrei einlagern, Brunnenrohr abdecken, Schläuche und Außenhahn leeren, Hahn offen lassen (Kosten: keine)",
+      "text": "Wetter: heute Nebel mit Raureif, Nächte auf Mi. und Do. bis −1,3 °C, Do. 3.12. mild bis 7 °C mit frostfreier Nacht. Ab Fr. 4.12. wieder leichter Frost, So. 6.12. fast Dauerfrost (höchstens 0,3 °C, Nacht −1,6 °C), Mo. 7.12. Regen (ca. 4,5 mm) und Böen bis 47 km/h. Falls die Wassertechnik noch offen ist: Do. 3.12. mittags ist das beste Fenster. Erst auf Frostrisse prüfen, dann Regenfässer samt Fallrohrfilter leeren und umdrehen, Pumpe und Leitungen entleeren, Pumpe frostfrei einlagern, Brunnenrohr abdecken, Schläuche und Außenhahn leeren, Hahn offen lassen (Kosten: keine)",
       "bereich": "Wasser & Technik · Regenfässer, Pumpe, Schläuche, Außenhahn",
       "kategorie": "wasser",
       "ref": [
@@ -49,7 +49,7 @@
       "done": false
     },
     {
-      "text": "Do. 3.12. ist der mildeste Tag vor dem Frost (bis 7,2 °C): falls noch offen Beerenschnitt (Johannisbeeren auf 8–10 kräftige Triebe auslichten, abgetragene Himbeer-Sommerruten bodennah ab) und letzte Fruchtmumien an Süßkirsche, Sauerkirsche und Pflaume abnehmen (Hausmüll, nicht Kompost). Gesundes Schnittgut auf den Laubhaufen neben der Sauerkirsche (Kosten: keine)",
+      "text": "Ebenfalls Do. 3.12. (mildester Tag): falls noch offen Beerenschnitt, also Johannisbeeren auf 8–10 kräftige Triebe auslichten und abgetragene Himbeer-Sommerruten bodennah abschneiden. Dazu die letzten Fruchtmumien an Süßkirsche, Sauerkirsche und Pflaume abnehmen (Hausmüll, nicht Kompost). Gesundes Schnittgut auf den Laubhaufen neben der Sauerkirsche (Kosten: keine)",
       "bereich": "Beeren · Johannisbeeren, Himbeeren / Obstbäume · Fruchtmumien",
       "kategorie": "obst",
       "ref": [
@@ -63,7 +63,7 @@
       "done": false
     },
     {
-      "text": "Gewächshaus: Di. 1.12. bis Do. 3.12. mittags bei Sonne etwa 10 Minuten lüften, dann wieder schließen. Feldsalat-Rosetten abschneiden statt ausreißen, Schimmeliges entfernen. Ab Fr. 4.12. bleibt das Haus zu, Vlies wieder locker über den Feldsalat. Nach dem Wind am So. 6.12. Laubmulch auf Beet 1 und Beet 2 sowie die Abdeckungen von Fässern und Brunnenrohr kontrollieren (Kosten: keine)",
+      "text": "Gewächshaus: Mi. 2.12. und Do. 3.12. mittags etwa 10 Minuten lüften, Feldsalat-Rosetten schneiden statt ausreißen, Schimmeliges entfernen. Ab Fr. 4.12. bleibt das Haus zu, Vlies locker über den Feldsalat. Nach dem Wind am Mo. 7.12. den Laubmulch auf Beet 1 und Beet 2 und die Abdeckungen von Fässern und Brunnenrohr kontrollieren (Kosten: keine)",
       "bereich": "Gewächshaus · Feldsalat / Beet 1, Beet 2 / Wasser & Technik",
       "kategorie": "gewaechshaus",
       "ref": [
